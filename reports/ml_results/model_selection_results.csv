@@ -1,0 +1,5 @@
+Model,CV RMSE Mean
+Tuned Random Forest,119206811.4329962
+Linear Regression,121191721.03662208
+Random Forest,121262661.47413012
+Dummy Regressor,174966355.55851752

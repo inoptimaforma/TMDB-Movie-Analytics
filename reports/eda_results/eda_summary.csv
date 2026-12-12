@@ -1,0 +1,20 @@
+Metric,Value
+Total Movies,4803
+Unique Genres,20
+Movies with Financial Data,3229
+Financial Data Coverage (%),67.22881532375598
+Average Budget (USD),40654444.774233505
+Median Budget (USD),25000000.0
+Average Revenue (USD),121242957.26138124
+Median Revenue (USD),55184721.0
+Average Rating,6.17184138367433
+Average Runtime,107.66072177926983
+Budget-Revenue Correlation,0.7053993306781383
+Rating-Revenue Correlation,0.18057888768069233
+Runtime-Revenue Correlation,0.23352618981374193
+Highest Average Revenue Genre,Animation
+Highest Median ROI Genre,Documentary
+Highest Average Revenue Month,Jun
+Revenue Above Budget Rate (%),75.50325178073707
+Machine Learning Records,3229
+Machine Learning Features,25

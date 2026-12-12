@@ -1,0 +1,112 @@
+
+TMDB MOVIE ANALYTICS
+MACHINE LEARNING FINDINGS
+
+1. DATA MINING TASK
+
+Task: Regression
+Objective: Predict movie revenue.
+Target variable: Revenue in USD.
+
+2. DATASET
+
+Total observations: 3,229
+Training observations: 2,583
+Testing observations: 646
+Predictor variables: 25
+
+3. MODELS
+
+- Dummy Regressor (Baseline)
+- Linear Regression
+- Random Forest Regressor
+- Tuned Random Forest Regressor
+
+4. VALIDATION STRATEGY
+
+Training/testing split: 80/20
+Random state: 42
+Cross-validation: 5 folds
+
+Preprocessing and hyperparameter tuning were
+performed using training data only.
+
+Model selection was based on cross-validation RMSE.
+
+5. BASELINE PERFORMANCE
+
+MAE: $124,322,872.46
+RMSE: $225,340,180.50
+
+6. SELECTED MODEL PERFORMANCE
+
+Model: Tuned Random Forest
+
+MAE: $81,882,028.54
+RMSE: $154,469,382.43
+R-squared: 0.5279
+
+7. IMPROVEMENT OVER BASELINE
+
+MAE improvement:
+34.14%
+
+RMSE improvement:
+31.45%
+
+The selected model achieved lower test RMSE than the baseline.
+
+8. FEATURE IMPORTANCE
+
+Most important feature according to permutation importance:
+budget
+
+Feature importance represents predictive contribution,
+not a causal effect.
+
+9. LIMITATIONS
+
+- The dataset is historical and is not representative
+  of every movie.
+
+- Movies with missing or zero budgets and revenues
+  were excluded from the regression dataset.
+
+- This exclusion may introduce selection bias.
+
+- Financial values are not adjusted for inflation.
+
+- Marketing expenses and distribution costs
+  are not available.
+
+- Post-release variables were excluded to reduce
+  data leakage.
+
+- Movie revenue is affected by factors not included
+  in the dataset.
+
+- Predictions may be inaccurate for extreme movies.
+
+- A random train/test split does not establish
+  performance on future movie releases.
+
+- Cross-validation tuning scores may be optimistic
+  because the best configuration was selected from
+  multiple candidates.
+
+- The test set was used after model selection.
+
+- The model produces estimates rather than
+  guaranteed financial outcomes.
+
+- The model has not been validated on contemporary
+  movie releases.
+
+10. DEPLOYMENT
+
+The selected model and its preprocessing pipeline
+were saved for integration into a Streamlit application.
+
+Saved model: revenue_model.pkl
+Saved features: feature_columns.pkl
+Saved metadata: model_metadata.json
